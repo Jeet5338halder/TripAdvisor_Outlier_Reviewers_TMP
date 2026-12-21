@@ -1,0 +1,30 @@
+{
+  "data_quality": {
+    "n_rows": 980,
+    "n_cols": 5,
+    "missing_total": 0,
+    "full_duplicates": 0,
+    "unique_user_ids": 980,
+    "feature_only_duplicates": 39
+  },
+  "pca_explained_variance_ratio": [
+    0.3025,
+    0.2749,
+    0.2395
+  ],
+  "model_comparison": {
+    "n_total": 980,
+    "if_outliers": 49,
+    "dbscan_outliers": 46,
+    "dbscan_clusters": 2,
+    "consensus_outliers": 34,
+    "if_only_outliers": 15,
+    "dbscan_only_outliers": 12,
+    "both_normal": 919,
+    "jaccard_similarity": 0.5574,
+    "cohens_kappa": 0.7013,
+    "overall_agreement_pct": 97.24,
+    "spearman_if_score_vs_knn_dist": -0.7991,
+    "spearman_p_value": 2.3087143774230247e-218
+  }
+}
